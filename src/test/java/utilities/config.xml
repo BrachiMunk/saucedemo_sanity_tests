@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<config>
+    <URL>https://www.saucedemo.com/</URL>
+
+    <STANDARD_USER>standard_user</STANDARD_USER>
+    <LOCKED_USERNAME>locked_out_user</LOCKED_USERNAME>
+    <PASSWORD>secret_sauce</PASSWORD>
+
+
+</config>
+
